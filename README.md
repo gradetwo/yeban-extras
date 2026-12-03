@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/yeban-lockup-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/brand/yeban-lockup-light.svg">
+    <img src="assets/brand/yeban-lockup-light.svg" alt="Yeban" width="220">
+  </picture>
+</p>
+
 # yeban-extras · Yeban Extras
 
 **English** | [简体中文](README.zh-CN.md)

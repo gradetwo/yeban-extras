@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/yeban-lockup-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/brand/yeban-lockup-light.svg">
+    <img src="assets/brand/yeban-lockup-light.svg" alt="夜半 (Yeban)" width="220">
+  </picture>
+</p>
+
 # yeban-extras · 夜半扩展仓
 
 [English](README.md) | **简体中文**
